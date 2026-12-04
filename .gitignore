@@ -1,0 +1,38 @@
+# Rust
+/target
+
+# Node and Vite
+/node_modules
+/.vite
+
+# Vite build output and dev server hot file
+/public/build
+/public/hot
+
+# Vite SSR bundle
+/bootstrap/ssr
+
+# Local environment
+.env
+.env.testing
+/.cargo/config.local.toml
+# Agent workflow artifacts, worktrees, and skill debug output
+/.agents/tasks/
+/.worktrees/
+/.antislop-pixel/
+# Project docs stay local (DEC-043); .kiroignore keeps them readable for Kiro
+/docs/
+# Third-party skill packs stay local (DEC-043); only the Laravel for Rust skills are committed
+/.agents/skills/*
+!/.agents/skills/auth-and-authorization/
+!/.agents/skills/database-and-models/
+!/.agents/skills/inertia-frontend/
+!/.agents/skills/queues-and-workflows/
+!/.agents/skills/testing-laravel-rust-apps/
+!/.agents/skills/validation-and-input/
+!/.agents/skills/writing-laravel-rust-apps/
+# Local Kiro settings (MCP config may hold credentials) and personal hooks (DEC-034: no project hooks)
+/.kiro/settings/
+/.kiro/hooks/
+# Local PostgreSQL server log
+/logfile

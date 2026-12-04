@@ -1,0 +1,16 @@
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_29)">
+<path d="M100 200C155.228 200 200 155.228 200 100C200 44.7715 155.228 0 100 0C44.7715 0 0 44.7715 0 100C0 155.228 44.7715 200 100 200Z" fill="#E8FF00"/>
+<path d="M200 400C200 510.457 110.457 600 0 600V400H200Z" fill-rule="evenodd" clip-rule="evenodd" fill="#E8FF00"/>
+<path d="M200 400H400V600H200V400Z" fill-rule="evenodd" clip-rule="evenodd" fill="#E8FF00"/>
+<path d="M400 0H200V200H400V0Z" fill="#E8FF00"/>
+<path d="M600 0V200H400V199.999C400 146.956 421.071 96.085 458.578 58.578C496.085 21.071 546.957 0 600 0Z" fill-rule="evenodd" clip-rule="evenodd" fill="#E8FF00"/>
+<path d="M100 200L200 300L100 400L0 300L100 200Z" fill-rule="evenodd" clip-rule="evenodd" fill="#E8FF00"/>
+<path d="M500 600C555.228 600 600 555.228 600 500C600 444.772 555.228 400 500 400C444.772 400 400 444.772 400 500C400 555.228 444.772 600 500 600Z" fill="#E8FF00"/>
+</g>
+<defs>
+<clipPath id="clip0_1_29">
+<rect width="600" height="600" fill="white"/>
+</clipPath>
+</defs>
+</svg>
